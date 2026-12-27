@@ -58,3 +58,8 @@ pip install -e .
 ## License
 
 Licensed under Apache-2.0.
+
+## Documentation and Standards
+
+- [Documentation index](docs/README.md)
+- [Error catalog](errors/README.md)
